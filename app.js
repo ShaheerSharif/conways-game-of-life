@@ -6,7 +6,7 @@
  * 4. Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
  */
 
-const COLS = 20;
+const COLS = 40;
 const ROWS = 20;
 const GAPS = 1; // in px
 const INTERVAL = 100; // simulation delay in ms
@@ -18,7 +18,7 @@ function initGrid() {
 
   if (!gridContainer) return;
 
-  gridContainer.style.gridTemplateColumns = "1fr ".repeat(COLS);
+  gridContainer.style.gridTemplateColumns = `repeat(${ROWS}, 1fr)`;
   gridContainer.style.gap = `${GAPS}px`;
 
   const gridFragment = document.createDocumentFragment();
